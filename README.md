@@ -8,6 +8,3 @@ A simple Student ID Card project created using HTML and CSS.
 
 ## Features
 - It contains the college details of the student. 
-
-## Author
-Juhi Kushwaha
